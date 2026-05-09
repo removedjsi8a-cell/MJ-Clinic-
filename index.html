@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MJ Clinic - Expert Orthopaedic & Joint Replacement Care. Dr. S. Noordeen provides specialized diagnosis and treatment for bone, joint, spine, fracture, arthritis, and sports injury conditions.">
+    <meta name="keywords" content="orthopaedic, joint replacement, knee replacement, back pain, fracture, arthritis, sports injury, physiotherapy, Dr. S. Noordeen, bone and joint care">
+    <meta name="author" content="MJ Clinic">
+    <meta property="og:title" content="MJ Clinic - Expert Orthopaedic & Joint Replacement Care">
+    <meta property="og:description" content="Expert orthopaedic care with Dr. S. Noordeen. Specialized in knee replacement, fracture management, arthritis care, and sports injury treatment.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0d6b94">
+    <title>MJ Clinic | Expert Orthopaedic & Joint Replacement Care</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://i.ibb.co/3mgGcLjZ/Untitled-3.png" as="image">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #0d6b94;
+            --primary-dark: #0a5477;
+            --primary-light: #149cc7;
+            --primary-glow: rgba(13, 107, 148, 0.35);
+            --accent: #f59e0b;
+            --accent-glow: rgba(245, 158, 11, 0.4);
+            --surface: #ffffff;
+            --surface-alt: #f8fafc;
+            --surface-glass: rgba(255, 255, 255, 0.72);
+            --text: #1e293b;
+            --text-secondary: #64748b;
+            --text-muted: #94a3b8;
+            --border: #e2e8f0;
+            --border-light: #f1f5f9;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.06);
+            --shadow-xl: 0 32px 64px rgba(0, 0, 0, 0.12), 0 12px 24px rgba(0, 0, 0, 0.06);
+            --shadow-glow: 0 0 60px rgba(13, 107, 148, 0.25), 0 0 120px rgba(13, 107, 148, 0.12);
+            --radius-sm: 10px;
+            --radius: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+            --font-ui: 'Inter', sans-serif;
+            --section-py: 50px;
+            --section-py-mobile: 30px;
+        }
+
+        [data-theme="dark"] {
+            --surface: #0f172a;
+            --surface-alt: #1e293b;
+            --surface-glass: rgba(15, 23, 42, 0.78);
+            --text: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --border-light: #1e293b;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.5);
+            --shadow-xl: 0 32px 64px rgba(0, 0, 0, 0.55);
+            --shadow-glow: 0 0 60px rgba(13, 107, 148, 0.3), 0 0 120px rgba(13, 107, 148, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        body {
+            font-family: var(--font-body);
+            background: var(--surface-alt);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+            transition: background var(--transition-slow), color var(--transition-slow);
+        }
+
+        #scroll-progress {
+            position: fixed; top: 0; left: 0; height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 99990; transition: width 0.1s linear;
+            border-radius: 0 3px 3px 0; box-shadow: 0 0 12px var(--primary-glow);
+        }
+
+        #loading-screen {
+            position: fixed; inset: 0; background: #ffffff; z-index: 99999;
+            display: flex; align-items: center; justify-content: center;
+            flex-direction: column; transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        #loading-screen.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+        .preloader-medical {
+            position: relative; width: 100px; height: 100px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .preloader-medical .ring {
+            position: absolute; width: 100px; height: 100px; border-radius: 50%;
+            border: 3px solid transparent; border-top-color: var(--primary);
+            animation: rotateRing 1.2s linear infinite;
+        }
+        .preloader-medical .ring:nth-child(2) {
+            width: 80px; height: 80px; border-top-color: var(--primary-light);
+            animation-duration: 1.8s; animation-direction: reverse;
+        }
+        .preloader-medical .cross {
+            position: relative; z-index: 2; width: 44px; height: 44px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .preloader-medical .cross::before,
+        .preloader-medical .cross::after {
+            content: ''; position: absolute; background: var(--primary); border-radius: 3px;
+        }
+        .preloader-medical .cross::before { width: 100%; height: 12px; top: 50%; transform: translateY(-50%); }
+        .preloader-medical .cross::after { height: 100%; width: 12px; left: 50%; transform: translateX(-50%); }
+        .preloader-text {
+            margin-top: 24px; font-weight: 700; color: #0d6b94;
+            font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1rem;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            animation: preloaderFadeText 1.6s ease-in-out infinite;
+        }
+        @keyframes rotateRing { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @keyframes preloaderFadeText { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+        #back-to-top {
+            position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px;
+            border-radius: 50%; background: var(--primary); color: #fff; border: none;
+            cursor: pointer; z-index: 9990; display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; box-shadow: var(--shadow-lg);
+            opacity: 0; visibility: hidden; transform: translateY(20px);
+            transition: all var(--transition);
+        }
+        #back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+        #back-to-top:hover { background: var(--primary-dark); transform: translateY(-4px); box-shadow: var(--shadow-xl); }
+
+        .float-btn {
+            position: fixed; width: 56px; height: 56px; border-radius: 50%; border: none;
+            cursor: pointer; z-index: 9991; display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem; box-shadow: var(--shadow-lg); transition: all var(--transition);
+            animation: floatPulse 3s ease-in-out infinite;
+        }
+        @keyframes floatPulse {
+            0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35); }
+            50% { box-shadow: 0 8px 40px rgba(37, 211, 102, 0.6); }
+        }
+        #float-whatsapp { bottom: 100px; right: 30px; background: #25d366; color: #fff; }
+        #float-call {
+            bottom: 170px; right: 30px; background: #fff; color: var(--primary);
+            box-shadow: var(--shadow-xl); animation: floatPulse2 3s ease-in-out infinite 0.5s;
+        }
+        @keyframes floatPulse2 {
+            0%, 100% { box-shadow: 0 8px 24px rgba(13, 107, 148, 0.3); }
+            50% { box-shadow: 0 8px 40px rgba(13, 107, 148, 0.55); }
+        }
+        @media (max-width: 768px) {
+            .float-btn { width: 48px; height: 48px; font-size: 1.2rem; }
+            #float-whatsapp { bottom: 80px; right: 16px; }
+            #float-call { bottom: 140px; right: 16px; }
+            #back-to-top { bottom: 20px; right: 16px; width: 40px; height: 40px; font-size: 1rem; }
+        }
+
+        #navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 9990;
+            padding: 12px 0; transition: all var(--transition-slow); background: transparent;
+        }
+        #navbar.scrolled {
+            background: var(--surface-glass); backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px); box-shadow: var(--shadow);
+            padding: 6px 0; border-bottom: 1px solid var(--border-light);
+        }
+        .nav-container {
+            max-width: 1280px; margin: 0 auto; padding: 0 20px;
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .nav-logo {
+            font-family: var(--font-heading); font-size: 1.9rem; font-weight: 700;
+            color: #fff; text-decoration: none; display: flex; align-items: center;
+            gap: 10px; transition: color var(--transition); white-space: nowrap;
+        }
+        #navbar.scrolled .nav-logo { color: var(--text); }
+        .nav-logo-img {
+            width: 56px; height: 56px; object-fit: contain; border-radius: 8px;
+            transition: all var(--transition); flex-shrink: 0;
+            filter: brightness(1.15) drop-shadow(0 2px 6px rgba(0, 0, 0, 0.2));
+        }
+        #navbar.scrolled .nav-logo-img { filter: brightness(1) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.1)); }
+        .nav-logo-text { line-height: 1.2; letter-spacing: 0.02em; }
+        @media (max-width: 480px) {
+            .nav-logo { font-size: 1.45rem; gap: 7px; }
+            .nav-logo-img { width: 44px; height: 44px; }
+        }
+        .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
+        .nav-links a {
+            text-decoration: none; color: rgba(255, 255, 255, 0.9); font-weight: 500;
+            font-size: 0.93rem; transition: all var(--transition);
+            position: relative; letter-spacing: 0.01em;
+        }
+        #navbar.scrolled .nav-links a { color: var(--text); }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 2px;
+            background: var(--primary-light); transition: width var(--transition); border-radius: 2px;
+        }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-cta {
+            background: var(--primary); color: #fff !important; padding: 11px 22px;
+            border-radius: 50px; font-weight: 600 !important; transition: all var(--transition) !important;
+            box-shadow: 0 4px 16px var(--primary-glow); white-space: nowrap;
+        }
+        .nav-cta:hover {
+            background: var(--primary-dark) !important;
+            box-shadow: 0 6px 24px var(--primary-glow); transform: translateY(-2px);
+        }
+        .nav-cta::after { display: none !important; }
+        #mobile-menu-btn {
+            display: none; background: none; border: none; color: #fff;
+            font-size: 1.8rem; cursor: pointer; z-index: 9992;
+        }
+        #navbar.scrolled #mobile-menu-btn { color: var(--text); }
+        .mobile-drawer-close {
+            display: none; position: absolute; top: 20px; right: 20px;
+            background: none; border: none; font-size: 2rem; color: var(--text);
+            cursor: pointer; z-index: 9993; width: 44px; height: 44px; border-radius: 50%;
+            align-items: center; justify-content: center; background: var(--surface-alt);
+            transition: all var(--transition);
+        }
+        .mobile-drawer-close:hover { background: #ef4444; color: #fff; }
+        @media (max-width: 1024px) {
+            .nav-links {
+                position: fixed; top: 0; right: -100%; width: 300px; height: 100vh;
+                background: var(--surface); flex-direction: column; padding: 80px 32px 32px;
+                gap: 20px; transition: right var(--transition-slow); box-shadow: var(--shadow-xl);
+                z-index: 9991;
+            }
+            .nav-links.active { right: 0; }
+            .nav-links a { color: var(--text) !important; }
+            #mobile-menu-btn { display: block; }
+            .mobile-drawer-close { display: flex; }
+            .nav-links .mobile-drawer-close { display: flex; }
+        }
+
+        #hero {
+            min-height: 100vh;
+            display: flex; align-items: center; position: relative; overflow: hidden;
+            background: linear-gradient(135deg, #0f172a 0%, #0a5477 40%, #0d6b94 70%, #149cc7 100%);
+            background-size: 400% 400%; animation: gradientShift 15s ease infinite;
+        }
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            25% { background-position: 100% 0%; }
+            50% { background-position: 100% 100%; }
+            75% { background-position: 0% 100%; }
+        }
+        #hero::before {
+            content: ''; position: absolute; inset: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(13, 107, 148, 0.35) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(245, 158, 11, 0.2) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(6, 182, 212, 0.2) 0%, transparent 50%);
+            z-index: 1;
+        }
+        #particles-canvas {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 2; pointer-events: none;
+        }
+        .hero-content {
+            position: relative; z-index: 3; max-width: 1280px; margin: 0 auto;
+            padding: 200px 24px 60px;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 36px;
+            align-items: center; width: 100%;
+        }
+        .hero-text h1 {
+            font-family: var(--font-heading); font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+            font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 14px;
+            letter-spacing: -0.02em;
+        }
+        .hero-text h1 span {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b, #fbbf24);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .hero-text p {
+            font-size: 1.05rem; color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 22px; max-width: 440px; line-height: 1.7;
+        }
+        .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px;
+            border-radius: 50px; font-weight: 600; font-size: 0.93rem; cursor: pointer;
+            border: none; text-decoration: none; transition: all var(--transition);
+            letter-spacing: 0.01em; font-family: var(--font-ui);
+        }
+        .btn-primary { background: #fff; color: #0a5477; box-shadow: 0 8px 32px rgba(255, 255, 255, 0.25); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(255, 255, 255, 0.4); }
+        .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, 0.5); }
+        .btn-outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #fff; transform: translateY(-3px); }
+        .btn-sm { padding: 10px 20px; font-size: 0.85rem; }
+        .btn-accent { background: var(--accent); color: #1e293b; box-shadow: 0 4px 20px var(--accent-glow); }
+        .btn-accent:hover { background: #e89809; transform: translateY(-2px); box-shadow: 0 8px 28px var(--accent-glow); }
+        .hero-image {
+            position: relative; display: flex; align-items: center; justify-content: center;
+        }
+        .hero-image .glow-orb {
+            position: absolute; width: 280px; height: 280px; border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.16) 0%, transparent 70%);
+            animation: orbFloat 6s ease-in-out infinite; z-index: 0;
+        }
+        @keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(20px, -30px) scale(1.08); }
+            66% { transform: translate(-15px, 25px) scale(0.94); }
+        }
+        .hero-image img {
+            position: relative; z-index: 1; max-width: 100%; height: auto;
+            border-radius: var(--radius-xl); box-shadow: var(--shadow-xl);
+            animation: imageFloat 5s ease-in-out infinite; object-fit: cover;
+            aspect-ratio: 3/4; max-height: 420px;
+        }
+        @keyframes imageFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr; text-align: center;
+                gap: 28px; padding: 150px 24px 50px;
+            }
+            .hero-text p { max-width: 100%; margin-left: auto; margin-right: auto; }
+            .hero-btns { justify-content: center; }
+            .hero-image img { max-height: 280px; }
+        }
+        @media (max-width: 480px) {
+            .hero-content { padding-top: 130px; }
+        }
+
+        .section {
+            padding: var(--section-py) 24px; max-width: 1280px; margin: 0 auto;
+        }
+        @media (max-width: 768px) { .section { padding: var(--section-py-mobile) 16px; } }
+        .section-header { text-align: center; margin-bottom: 24px; }
+        .section-badge {
+            display: inline-block; padding: 7px 16px; background: rgba(13, 107, 148, 0.1);
+            color: var(--primary); border-radius: 50px; font-weight: 600; font-size: 0.82rem;
+            letter-spacing: 0.04em; margin-bottom: 10px; text-transform: uppercase;
+        }
+        .section-title {
+            font-family: var(--font-heading); font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+            font-weight: 700; color: var(--text); margin-bottom: 8px; letter-spacing: -0.02em;
+        }
+        .section-subtitle { color: var(--text-secondary); font-size: 0.95rem; max-width: 520px; margin: 0 auto; }
+
+        .glass-card {
+            background: var(--surface-glass); backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px); border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow);
+            transition: all var(--transition-slow); position: relative; overflow: hidden;
+            contain: layout style;
+        }
+        .glass-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            opacity: 0; transition: opacity var(--transition);
+        }
+        .glass-card:hover {
+            box-shadow: var(--shadow-xl); transform: translateY(-5px);
+            border-color: var(--primary-light); box-shadow: 0 0 40px var(--primary-glow), var(--shadow-xl);
+        }
+        .glass-card:hover::before { opacity: 1; }
+        .glass-card .card-icon {
+            width: 48px; height: 48px; border-radius: var(--radius); display: flex;
+            align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 12px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: #fff; box-shadow: 0 4px 16px var(--primary-glow);
+        }
+        .glass-card .card-icon img { width: 24px; height: 24px; object-fit: contain; filter: brightness(0) invert(1); }
+        .glass-card h3 { font-family: var(--font-heading); font-size: 1.15rem; margin-bottom: 4px; color: var(--text); }
+        .glass-card p { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+
+        .about-doctor-card {
+            display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center;
+            background: var(--surface); border-radius: var(--radius-xl); padding: 24px;
+            box-shadow: var(--shadow); border: 1px solid var(--border-light);
+        }
+        .about-doctor-card .dr-avatar {
+            width: 100%; max-width: 240px; height: 260px; border-radius: var(--radius-lg);
+            box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center;
+            background: linear-gradient(180deg, #e8f4f8 0%, #d0e8f2 50%, #b8d8e8 100%);
+            overflow: hidden; margin: 0 auto;
+        }
+        .about-doctor-card .dr-avatar svg { width: 70%; height: 70%; }
+        .about-doctor-card .dr-info h3 { font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 2px; }
+        .about-doctor-card .dr-specialty { color: var(--primary); font-weight: 600; font-size: 0.88rem; margin-bottom: 10px; }
+        .about-doctor-card .dr-bio { color: var(--text-secondary); line-height: 1.7; font-size: 0.93rem; }
+        @media (max-width: 768px) {
+            .about-doctor-card { grid-template-columns: 1fr; padding: 20px; gap: 16px; }
+            .about-doctor-card .dr-avatar { height: 200px; max-width: 180px; }
+        }
+
+        .counters-row { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px; }
+        .counter-item { text-align: center; flex: 1; min-width: 110px; }
+        .counter-number { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 700; color: var(--primary); line-height: 1; }
+        .counter-label { color: var(--text-secondary); font-size: 0.82rem; margin-top: 3px; }
+
+        .testimonial-swiper { padding: 6px 0 40px; overflow: hidden; }
+        .swiper-wrapper { min-height: 160px; }
+        .testimonial-card {
+            background: var(--surface-glass); backdrop-filter: blur(12px);
+            border-radius: var(--radius-lg); padding: 16px; border: 1px solid var(--border-light);
+            box-shadow: var(--shadow); text-align: center; min-height: 160px; height: 100%;
+            display: flex; flex-direction: column; justify-content: flex-start; align-items: center;
+        }
+        .swiper-slide { height: auto; display: flex; align-items: stretch; }
+        .swiper-slide .testimonial-card { width: 100%; }
+        .stars { color: #f59e0b; font-size: 1.05rem; margin-bottom: 6px; flex-shrink: 0; }
+        .testimonial-text {
+            font-style: italic; color: var(--text-secondary); margin-bottom: 8px;
+            line-height: 1.6; font-size: 0.93rem; flex-grow: 1;
+            display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+            overflow: hidden; text-overflow: ellipsis; max-height: 80px;
+        }
+        .testimonial-author { font-weight: 600; color: var(--text); font-size: 0.9rem; flex-shrink: 0; margin-top: auto; }
+
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+        .gallery-item { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; transition: all var(--transition); background: var(--surface); box-shadow: var(--shadow-sm); }
+        .gallery-item a { display: block; overflow: hidden; line-height: 0; }
+        .gallery-item:hover { transform: scale(1.03); box-shadow: var(--shadow-xl); }
+        .gallery-item img { width: 100%; height: 180px; object-fit: cover; display: block; transition: transform var(--transition-slow); }
+        .gallery-item:hover img { transform: scale(1.06); }
+        .gallery-caption { text-align: center; padding: 8px 6px; font-size: 0.78rem; color: var(--text-muted); font-weight: 500; letter-spacing: 0.03em; background: var(--surface-alt); border-top: 1px solid var(--border-light); }
+
+        /* Removed the #booking::before pseudo-element (top right colored blob) */
+        #booking { background: var(--surface); border-radius: var(--radius-xl); padding: 28px; box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .form-group { display: flex; flex-direction: column; gap: 4px; }
+        .form-group.full { grid-column: 1 / -1; }
+        .form-group label { font-weight: 600; font-size: 0.81rem; color: var(--text); letter-spacing: 0.02em; }
+        .form-group input, .form-group select, .form-group textarea {
+            padding: 11px 12px; border: 2px solid var(--border); border-radius: var(--radius-sm);
+            font-family: var(--font-body); font-size: 0.9rem; background: var(--surface-alt);
+            color: var(--text); transition: all var(--transition); resize: vertical;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none; border-color: var(--primary-light); box-shadow: 0 0 0 4px rgba(13, 107, 148, 0.1);
+            background: var(--surface);
+        }
+        .form-group input.error, .form-group select.error, .form-group textarea.error {
+            border-color: #ef4444; box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.08); background: #fff5f5;
+        }
+        .field-error { color: #ef4444; font-size: 0.75rem; font-weight: 500; display: none; align-items: center; gap: 4px; margin-top: 2px; }
+        .field-error.visible { display: flex; }
+        @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } #booking { padding: 18px; } }
+
+        #success-popup { position: fixed; inset: 0; z-index: 99995; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); opacity: 0; visibility: hidden; transition: all var(--transition); }
+        #success-popup.active { opacity: 1; visibility: visible; }
+        #success-popup .popup-content { background: var(--surface); border-radius: var(--radius-xl); padding: 30px; text-align: center; max-width: 360px; box-shadow: var(--shadow-xl); }
+        #success-popup .checkmark { width: 64px; height: 64px; border-radius: 50%; background: #22c55e; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; font-size: 1.8rem; color: #fff; animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes popIn { 0% { transform: scale(0); } 100% { transform: scale(1); } }
+
+        #slot-warning, #sunday-warning { display: none; color: #ef4444; font-size: 0.82rem; margin-top: 3px; font-weight: 500; align-items: center; gap: 4px; }
+        #slot-warning.visible, #sunday-warning.visible { display: flex; }
+
+        #form-validation-summary { display: none; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-sm); padding: 10px 14px; margin-bottom: 14px; color: #991b1b; font-size: 0.83rem; font-weight: 500; align-items: flex-start; gap: 8px; line-height: 1.5; }
+        #form-validation-summary.visible { display: flex; }
+
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+        .contact-info-item { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px; }
+        .contact-info-item i { font-size: 1.1rem; color: var(--primary); margin-top: 2px; }
+        .contact-info-item strong { font-size: 0.88rem; display: block; margin-bottom: 1px; }
+        .contact-info-item p { font-size: 0.85rem; }
+        .map-embed {
+            border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow);
+            width: 100%; height: 280px; background: var(--surface-alt);
+        }
+        .map-embed iframe, .map-embed img {
+            display: block; width: 100%; height: 100%; object-fit: cover;
+        }
+        @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } .map-embed { height: 220px; } }
+
+        footer { background: var(--surface); border-top: 1px solid var(--border-light); padding: 20px; text-align: center; color: var(--text-muted); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.02em; }
+        footer p { margin: 0; }
+
+        .section-bg-wrap { background: var(--surface); border-radius: var(--radius-xl); margin: 0 16px 20px; padding: 32px 24px; max-width: 1280px; margin-left: auto; margin-right: auto; }
+        @media (max-width: 768px) { .section-bg-wrap { margin: 0 10px 16px; padding: 20px 12px; } }
+
+        .ri-spin { animation: riSpin 0.8s linear infinite; }
+        @keyframes riSpin { to { transform: rotate(360deg); } }
+
+        @media (max-width: 480px) {
+            .preloader-medical { width: 80px; height: 80px; }
+            .preloader-medical .ring { width: 80px; height: 80px; }
+            .preloader-medical .ring:nth-child(2) { width: 64px; height: 64px; }
+            .preloader-medical .cross { width: 36px; height: 36px; }
+            .preloader-text { font-size: 0.95rem; margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loading-screen">
+        <div class="preloader-medical">
+            <div class="ring"></div>
+            <div class="ring"></div>
+            <div class="cross"></div>
+        </div>
+        <p class="preloader-text">MJ CLINIC</p>
+    </div>
+
+    <div id="scroll-progress"></div>
+
+    <button id="back-to-top" aria-label="Back to top"><i class="ri-arrow-up-line"></i></button>
+
+    <button class="float-btn" id="float-whatsapp" aria-label="WhatsApp Chat" title="Chat on WhatsApp">
+        <i class="ri-whatsapp-line"></i>
+    </button>
+    <button class="float-btn" id="float-call" aria-label="Call Now" title="Call Now">
+        <i class="ri-phone-line"></i>
+    </button>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="https://i.ibb.co/3mgGcLjZ/Untitled-3.png" alt="MJ Clinic Logo" class="nav-logo-img" width="56" height="56" loading="eager" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <span class="nav-logo-text">MJ Clinic</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <button class="mobile-drawer-close" id="drawer-close-btn" aria-label="Close menu"><i class="ri-close-line"></i></button>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about-doctor">About Doctor</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking-section" class="nav-cta">Book Now</a></li>
+            </ul>
+            <button id="mobile-menu-btn" aria-label="Menu"><i class="ri-menu-line"></i></button>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <h1>Expert <span>Orthopaedic Care</span> for a Pain-Free Life</h1>
+                <p>Dr. S. Noordeen provides specialized diagnosis and treatment for bone, joint, spine, fracture, arthritis, and sports injury conditions with compassionate, patient-focused care.</p>
+                <div class="hero-btns">
+                    <a href="#booking-section" class="btn btn-primary">Book Appointment <i class="ri-arrow-right-line"></i></a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
+                <div class="glow-orb"></div>
+                <!-- Hero image with reliable Unsplash source -->
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&h=667&fit=crop&auto=format&q=80" 
+                     alt="Orthopaedic Care" width="500" height="667" loading="eager" decoding="async" fetchpriority="high"
+                     onerror="if(!this._fallback1){this._fallback1=true;this.src='https://images.unsplash.com/photo-1551076805-e1869033e561?w=500&h=667&fit=crop&auto=format&q=80';}else{this.style.display='none';var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('width','500');svg.setAttribute('height','667');svg.setAttribute('viewBox','0 0 500 667');svg.innerHTML='<rect fill=\"%23e8f4f8\" width=\"500\" height=\"667\"/><circle cx=\"250\" cy=\"260\" r=\"90\" fill=\"%230d6b94\" opacity=\"0.8\"/><text x=\"250\" y=\"270\" text-anchor=\"middle\" fill=\"white\" font-size=\"60\" font-family=\"serif\">+</text><text x=\"250\" y=\"430\" text-anchor=\"middle\" fill=\"%230d6b94\" font-size=\"22\" font-family=\"sans-serif\">MJ Clinic</text>';this.parentNode.appendChild(svg);}">
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">Our Services</span>
+            <h2 class="section-title">Comprehensive Orthopaedic Care</h2>
+            <p class="section-subtitle">From consultation to rehabilitation, we offer a full spectrum of orthopaedic services for all bone and joint conditions.</p>
+        </div>
+        <div class="services-grid">
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="card-icon"><i class="ri-stethoscope-line"></i></div>
+                <h3>Orthopaedic Consultation</h3>
+                <p>Expert evaluation and diagnosis of bone, joint, and musculoskeletal conditions with personalized treatment plans.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="120">
+                <div class="card-icon"><i class="ri-shield-line"></i></div>
+                <h3>Fracture Management</h3>
+                <p>Comprehensive fracture care including casting, splinting, and surgical fixation for optimal bone healing.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="card-icon"><i class="ri-knife-blood-line"></i></div>
+                <h3>Joint Pain Treatment</h3>
+                <p>Advanced diagnosis and treatment for chronic and acute joint pain using conservative and interventional methods.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-icon"><i class="ri-windy-line"></i></div>
+                <h3>Arthritis Care</h3>
+                <p>Specialized management of osteoarthritis, rheumatoid arthritis, and other inflammatory joint conditions.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="240">
+                <div class="card-icon"><i class="ri-run-line"></i></div>
+                <h3>Knee Replacement Consultation</h3>
+                <p>Expert evaluation for total and partial knee replacement surgery with comprehensive pre and post-operative care.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="280">
+                <div class="card-icon"><i class="ri-body-scan-line"></i></div>
+                <h3>Back Pain Treatment</h3>
+                <p>Comprehensive spine care including diagnosis and treatment of back pain, sciatica, and disc problems.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="320">
+                <div class="card-icon"><i class="ri-basketball-line"></i></div>
+                <h3>Sports Injury Management</h3>
+                <p>Specialized care for sports-related injuries with focused rehabilitation to get you back to peak performance.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="360">
+                <div class="card-icon"><i class="ri-mental-health-line"></i></div>
+                <h3>Physiotherapy & Rehab</h3>
+                <p>Customized physiotherapy and rehabilitation programs to restore mobility, strength, and function.</p>
+            </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-icon"><img src="https://cdn-icons-png.flaticon.com/512/3063/3063179.png" alt="Bone and Joint Care" width="28" height="28" loading="lazy"></div>
+                <h3>Bone and Joint Care</h3>
+                <p>Complete bone health management including osteoporosis screening, nutritional guidance, and preventive care.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about-doctor">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">About Doctor</span>
+            <h2 class="section-title">Meet Your Specialist</h2>
+            <p class="section-subtitle">Dedicated to providing exceptional orthopaedic care with years of specialized experience.</p>
+        </div>
+        <div class="about-doctor-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="dr-avatar">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Dr. S. Noordeen Avatar">
+                    <defs>
+                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0d6b94"/><stop offset="100%" stop-color="#149cc7"/>
+                        </linearGradient>
+                        <linearGradient id="coatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e8f0f4"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="98" fill="url(#avatarGrad)" stroke="#fff" stroke-width="4"/>
+                    <circle cx="100" cy="78" r="38" fill="#f5e6d3" stroke="#e0d0b8" stroke-width="1.5"/>
+                    <ellipse cx="100" cy="170" rx="55" ry="40" fill="url(#coatGrad)" stroke="#d0dce4" stroke-width="1"/>
+                    <rect x="70" y="140" width="60" height="40" rx="4" fill="url(#coatGrad)" stroke="#d0dce4" stroke-width="0.8"/>
+                    <line x1="78" y1="150" x2="78" y2="175" stroke="#d0dce4" stroke-width="1.5" stroke-linecap="round"/>
+                    <line x1="122" y1="150" x2="122" y2="175" stroke="#d0dce4" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="88" cy="74" r="4" fill="#1e293b"/>
+                    <circle cx="112" cy="74" r="4" fill="#1e293b"/>
+                    <path d="M94 86 Q100 94 106 86" fill="none" stroke="#c9956b" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="94" y="58" width="12" height="14" rx="6" fill="#3d2b1a" opacity="0.85"/>
+                    <path d="M92 62 Q100 52 108 62" fill="#3d2b1a" opacity="0.7"/>
+                    <circle cx="100" cy="130" r="10" fill="#0d6b94" stroke="#fff" stroke-width="1.5"/>
+                    <path d="M96 130 L104 130 M100 126 L100 134" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="dr-info">
+                <h3>Dr. S. Noordeen</h3>
+                <p class="dr-specialty">Orthopaedic & Joint Replacement Surgeon</p>
+                <p class="dr-bio">Dr. S. Noordeen is an experienced Orthopaedic and Joint Replacement Surgeon providing expert diagnosis and treatment for bone, joint, spine, fracture, arthritis, and sports injury conditions. With a patient-focused approach, Dr. Noordeen combines advanced surgical techniques with compassionate care to ensure the best possible outcomes. Every treatment plan is personalized to meet the unique needs of each patient, helping them return to an active, pain-free lifestyle.</p>
+                <div class="counters-row" style="margin-top:14px;justify-content:flex-start;">
+                    <div class="counter-item"><div class="counter-number" data-target="1233">0</div><div class="counter-label">Happy Patients</div></div>
+                    <div class="counter-item"><div class="counter-number" data-target="9">0</div><div class="counter-label">Years Exp.</div></div>
+                    <div class="counter-item"><div class="counter-number" data-target="160">0</div><div class="counter-label">Surgeries</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="reviews">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">Patient Reviews</span>
+            <h2 class="section-title">What Our Patients Say</h2>
+        </div>
+        <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="200">
+            <div class="swiper-wrapper" id="reviews-swiper-wrapper">
+                <!-- Injected dynamically -->
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <p style="text-align:center;color:var(--text-muted);font-size:0.82rem;margin-top:4px;display:none;" id="no-reviews-msg">No reviews yet. Be the first to share your experience!</p>
+    </section>
+
+    <section class="section" id="gallery">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">Gallery</span>
+            <h2 class="section-title">Our Facility</h2>
+            <p class="section-subtitle">A modern, well-equipped orthopaedic clinic designed for your comfort.</p>
+        </div>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="200">
+            <div class="gallery-item">
+                <a href="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop" data-lightbox="gallery" data-title="Modern Consultation Room">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=300&fit=crop&auto=format&q=75" alt="Consultation Room" width="400" height="300" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23f1f5f9%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230d6b94%22 font-family=%22sans-serif%22%3EConsultation Room%3C/text%3E%3C/svg%3E';">
+                </a>
+                <p class="gallery-caption">Modern Consultation Room</p>
+            </div>
+            <div class="gallery-item">
+                <a href="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=600&h=400&fit=crop" data-lightbox="gallery" data-title="Advanced Physiotherapy Center">
+                    <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=400&h=300&fit=crop&auto=format&q=75" alt="Physiotherapy" width="400" height="300" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23f1f5f9%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230d6b94%22 font-family=%22sans-serif%22%3EPhysiotherapy%3C/text%3E%3C/svg%3E';">
+                </a>
+                <p class="gallery-caption">Advanced Physiotherapy Center</p>
+            </div>
+            <div class="gallery-item">
+                <a href="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop" data-lightbox="gallery" data-title="State-of-the-art Equipment">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop&auto=format&q=75" alt="Equipment" width="400" height="300" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23f1f5f9%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230d6b94%22 font-family=%22sans-serif%22%3EEquipment%3C/text%3E%3C/svg%3E';">
+                </a>
+                <p class="gallery-caption">State-of-the-art Equipment</p>
+            </div>
+            <div class="gallery-item">
+                <a href="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop" data-lightbox="gallery" data-title="Comfortable Waiting Area">
+                    <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&h=300&fit=crop&auto=format&q=75" alt="Waiting Area" width="400" height="300" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23f1f5f9%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230d6b94%22 font-family=%22sans-serif%22%3EWaiting Area%3C/text%3E%3C/svg%3E';">
+                </a>
+                <p class="gallery-caption">Comfortable Waiting Area</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="booking-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">Appointment</span>
+            <h2 class="section-title">Book Your Visit</h2>
+            <p class="section-subtitle">Schedule a consultation with Dr. S. Noordeen. We'll confirm your booking promptly.</p>
+        </div>
+        <div id="booking" data-aos="fade-up" data-aos-delay="200">
+            <form id="booking-form" novalidate>
+                <div id="form-validation-summary"><i class="ri-error-warning-line"></i><span id="form-validation-msg"></span></div>
+                <div class="form-grid">
+                    <div class="form-group"><label for="patientName">Full Name *</label><input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required minlength="2"><span class="field-error" id="error-patientName"><i class="ri-alert-line"></i> Please enter your full name (at least 2 characters).</span></div>
+                    <div class="form-group"><label for="mobileNumber">Mobile Number *</label><input type="tel" id="mobileNumber" name="mobileNumber" placeholder="+91 98765 43210" required pattern="^[6-9]\d{9}$" inputmode="numeric"><span class="field-error" id="error-mobileNumber"><i class="ri-alert-line"></i> Please enter a valid 10-digit Indian mobile number.</span></div>
+                    <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="your@email.com" required><span class="field-error" id="error-email"><i class="ri-alert-line"></i> Please enter a valid email address.</span></div>
+                    <div class="form-group"><label for="treatment">Treatment *</label><select id="treatment" name="treatment" required><option value="">Select Treatment</option><option value="Orthopaedic Consultation">Orthopaedic Consultation</option><option value="Fracture Management">Fracture Management</option><option value="Joint Pain Treatment">Joint Pain Treatment</option><option value="Arthritis Care">Arthritis Care</option><option value="Knee Replacement Consultation">Knee Replacement Consultation</option><option value="Back Pain Treatment">Back Pain Treatment</option><option value="Sports Injury Management">Sports Injury Management</option><option value="Physiotherapy & Rehabilitation">Physiotherapy & Rehabilitation</option><option value="Bone and Joint Care">Bone and Joint Care</option><option value="Other">Other</option></select><span class="field-error" id="error-treatment"><i class="ri-alert-line"></i> Please select a treatment service.</span></div>
+                    <div class="form-group"><label for="appointmentDate">Preferred Date *</label><input type="date" id="appointmentDate" name="appointmentDate" required min=""><span class="field-error" id="error-appointmentDate"><i class="ri-alert-line"></i> Please select a valid appointment date.</span><span id="sunday-warning"><i class="ri-alert-line"></i> Appointments are not available on Sundays. Please select another date.</span></div>
+                    <div class="form-group"><label for="appointmentTime">Preferred Time *</label><select id="appointmentTime" name="appointmentTime" required><option value="">Select Time Slot</option><option value="9:00 AM">9:00 AM</option><option value="10:00 AM">10:00 AM</option><option value="11:00 AM">11:00 AM</option><option value="12:00 PM">12:00 PM</option><option value="2:00 PM">2:00 PM</option><option value="3:00 PM">3:00 PM</option><option value="4:00 PM">4:00 PM</option><option value="5:00 PM">5:00 PM</option></select><span class="field-error" id="error-appointmentTime"><i class="ri-alert-line"></i> Please select a preferred time slot.</span><span id="slot-warning"><i class="ri-alert-line"></i> This time slot is already booked. Please choose another time.</span></div>
+                    <div class="form-group full"><label for="message">Additional Message</label><textarea id="message" name="message" rows="3" placeholder="Any specific concerns or requests..."></textarea></div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top:14px;width:100%;justify-content:center;font-size:0.98rem;padding:14px;" id="submit-btn"><i class="ri-calendar-check-line"></i> Confirm Appointment</button>
+                <p style="text-align:center;margin-top:8px;font-size:0.78rem;color:var(--text-muted);">Free consultation • No hidden charges • Instant confirmation</p>
+            </form>
+        </div>
+    </section>
+
+    <div id="success-popup">
+        <div class="popup-content">
+            <div class="checkmark"><i class="ri-check-line"></i></div>
+            <h3 style="font-family:var(--font-heading);font-size:1.3rem;">Booking Confirmed!</h3>
+            <p style="color:var(--text-secondary);margin:4px 0 2px;">Your appointment has been scheduled.</p>
+            <p style="font-weight:700;color:var(--primary);font-size:1.05rem;" id="popup-booking-id"></p>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-top:2px;">We'll send a confirmation to your email & WhatsApp.</p>
+            <button class="btn btn-primary btn-sm" style="margin-top:12px;" onclick="document.getElementById('success-popup').classList.remove('active')">Close</button>
+        </div>
+    </div>
+
+    <section class="section-bg-wrap" id="contact">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">Contact</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Visit our clinic or reach out to us for any queries. We're here to help.</p>
+        </div>
+        <div class="contact-grid" data-aos="fade-up" data-aos-delay="200">
+            <div>
+                <div class="contact-info-item"><i class="ri-map-pin-line"></i><div><strong>Address</strong><p style="color:var(--text-secondary);">MJ Clinic, 38A, MJ Complex, Small Chetty Street, Trichy – 620008</p></div></div>
+                <div class="contact-info-item"><i class="ri-phone-line"></i><div><strong>Phone</strong><p style="color:var(--text-secondary);">+91 78670 50925</p></div></div>
+                <div class="contact-info-item"><i class="ri-mail-line"></i><div><strong>Email</strong><p style="color:var(--text-secondary);">info@mjclinictrichy.com</p></div></div>
+                <div class="contact-info-item"><i class="ri-time-line"></i><div><strong>Working Hours</strong><p style="color:var(--text-secondary);">Mon–Fri: 8 AM – 7 PM<br>Sat: 9 AM – 3 PM<br>Sun: Closed</p></div></div>
+                <div class="contact-info-item"><i class="ri-alert-line"></i><div><strong>Emergency</strong><p style="color:#ef4444;font-weight:600;">+91 78670 50925</p></div></div>
+            </div>
+            <div class="map-embed" style="display:flex;flex-direction:column;">
+                <iframe title="MJ Clinic Location" src="https://maps.google.com/maps?q=MJ+Clinic+38A+MJ+Complex+Small+Chetty+Street+Trichy+620008&output=embed" width="100%" height="100%" style="border:0;border-radius:16px;flex:1;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <p style="text-align:center;margin-top:6px;font-size:0.78rem;">
+                    <a href="https://maps.app.goo.gl/drVmHgfBvGcDkS9g8" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MJ Clinic. All Rights Reserved.</p>
+    </footer>
+
+    <div class="toast" id="toast" style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--surface);color:var(--text);padding:12px 24px;border-radius:50px;box-shadow:var(--shadow-xl);z-index:99996;font-weight:600;font-size:0.9rem;display:flex;align-items:center;gap:8px;opacity:0;visibility:hidden;transition:all 0.4s ease;border-left:4px solid var(--primary);">
+        <i class="ri-notification-3-line" style="color:var(--primary);"></i><span id="toast-msg"></span>
+    </div>
+    <style>
+        .toast.active { opacity: 1; visibility: visible; bottom: 40px; }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <script>
+        (function() {
+            const firebaseConfig = {
+  apiKey: "AIzaSyAAuvg0V-Nstb1JpbysYayy0qdwXJSrGP8",
+  authDomain: "tornament-7f7b1.firebaseapp.com",
+  databaseURL: "https://tornament-7f7b1-default-rtdb.firebaseio.com",
+  projectId: "tornament-7f7b1",
+  storageBucket: "tornament-7f7b1.firebasestorage.app",
+  messagingSenderId: "745006177621",
+  appId: "1:745006177621:web:42e4bc546a995a7b30e3dc",
+  measurementId: "G-GV9SWL5EZL"
+};
+
+            let db = null;
+            let firebaseReady = false;
+            try { firebase.initializeApp(firebaseConfig); db = firebase.firestore(); firebaseReady = true; } catch (e) { console.warn('Firebase fallback'); }
+
+            const CLINIC_WHATSAPP = '917867050925';
+            const CLINIC_PHONE = '917867050925';
+            let reviewsSwiper = null;
+
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    const ls = document.getElementById('loading-screen');
+                    if (ls) ls.classList.add('hidden');
+                }, 800);
+            });
+
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+                const pb = document.getElementById('scroll-progress');
+                if (pb) pb.style.width = progress + '%';
+                const btn = document.getElementById('back-to-top');
+                if (btn) {
+                    if (scrollTop > 500) btn.classList.add('visible');
+                    else btn.classList.remove('visible');
+                }
+                const navbar = document.getElementById('navbar');
+                if (navbar) {
+                    if (scrollTop > 80) navbar.classList.add('scrolled');
+                    else navbar.classList.remove('scrolled');
+                }
+            });
+
+            document.getElementById('back-to-top')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navLinks = document.getElementById('nav-links');
+            const drawerClose = document.getElementById('drawer-close-btn');
+            if (mobileBtn && navLinks) {
+                mobileBtn.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                    const icon = mobileBtn.querySelector('i');
+                    if (icon) icon.className = navLinks.classList.contains('active') ? 'ri-close-line' : 'ri-menu-line';
+                });
+            }
+            if (drawerClose && navLinks) {
+                drawerClose.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    if (mobileBtn) mobileBtn.querySelector('i').className = 'ri-menu-line';
+                });
+            }
+            document.querySelectorAll('.nav-links a:not(.nav-cta)').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navLinks) navLinks.classList.remove('active');
+                    if (mobileBtn) mobileBtn.querySelector('i').className = 'ri-menu-line';
+                });
+            });
+
+            const canvas = document.getElementById('particles-canvas');
+            if (canvas) {
+                const ctx = canvas.getContext('2d');
+                let particles = [];
+                const resizeCanvas = () => {
+                    const hero = document.getElementById('hero');
+                    if (hero) {
+                        const r = hero.getBoundingClientRect();
+                        canvas.width = r.width; canvas.height = r.height;
+                        canvas.style.width = r.width + 'px'; canvas.style.height = r.height + 'px';
+                    } else { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+                };
+                const initParticles = () => {
+                    particles = [];
+                    for (let i = 0; i < 40; i++) {
+                        particles.push({ x: Math.random() * canvas.width, y: Math.random() * canvas.height, r: Math.random() * 2.2 + 0.8, dx: (Math.random() - 0.5) * 0.45, dy: (Math.random() - 0.5) * 0.45, alpha: Math.random() * 0.45 + 0.18 });
+                    }
+                };
+                resizeCanvas(); initParticles();
+                window.addEventListener('resize', () => { resizeCanvas(); initParticles(); });
+                function animate() {
+                    if (!canvas || canvas.width === 0) return requestAnimationFrame(animate);
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    particles.forEach(p => {
+                        p.x += p.dx; p.y += p.dy;
+                        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+                        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+                        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(255,255,255,${p.alpha})`; ctx.fill();
+                    });
+                    requestAnimationFrame(animate);
+                }
+                animate();
+            }
+
+            if (typeof AOS !== 'undefined') AOS.init({ duration: 700, once: true, easing: 'ease-out-cubic', offset: 60 });
+
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = +el.getAttribute('data-target');
+                        const dur = 1800; const start = performance.now();
+                        function upd(now) { const p = Math.min((now - start) / dur, 1); el.textContent = Math.floor(p * target).toLocaleString(); if (p < 1) requestAnimationFrame(upd); else el.textContent = target.toLocaleString(); }
+                        requestAnimationFrame(upd);
+                        counterObserver.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.4 });
+            document.querySelectorAll('.counter-number').forEach(el => counterObserver.observe(el));
+
+            function escapeHTML(s) { const d = document.createElement('div'); d.textContent = s || ''; return d.innerHTML; }
+
+            function renderReviews(arr) {
+                const w = document.getElementById('reviews-swiper-wrapper');
+                if (!w) return;
+                w.innerHTML = arr.map(r => {
+                    const stars = Array.from({ length: 5 }, (_, i) => i < (r.rating || 5) ? '★' : '☆').join('');
+                    return `<div class="swiper-slide"><div class="testimonial-card"><div class="stars">${stars}</div><p class="testimonial-text">"${escapeHTML(r.message)}"</p><p class="testimonial-author">— ${escapeHTML(r.username)}</p></div></div>`;
+                }).join('');
+                if (reviewsSwiper) { reviewsSwiper.destroy(true, true); reviewsSwiper = null; }
+                requestAnimationFrame(() => initSwiper());
+            }
+
+            function initSwiper() {
+                const sw = document.querySelector('.testimonial-swiper');
+                const wr = document.getElementById('reviews-swiper-wrapper');
+                if (!sw || !wr || wr.children.length === 0) {
+                    if (reviewsSwiper) { reviewsSwiper.destroy(true, true); reviewsSwiper = null; }
+                    return;
+                }
+                if (reviewsSwiper) { reviewsSwiper.update(); return; }
+                reviewsSwiper = new Swiper('.testimonial-swiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 16,
+                    loop: wr.children.length > 2,
+                    autoplay: { delay: 3500, disableOnInteraction: false },
+                    pagination: { el: '.swiper-pagination', clickable: true },
+                    observer: true,
+                    observeParents: true,
+                    breakpoints: {
+                        640: { slidesPerView: 1.5 },
+                        1024: { slidesPerView: 2.5 }
+                    }
+                });
+            }
+
+            function loadReviews() {
+                const noMsg = document.getElementById('no-reviews-msg');
+                const fallback = [
+                    { username: 'Rahul M.', rating: 5, message: 'Dr. Noordeen is excellent! My knee pain is completely gone after the treatment.' },
+                    { username: 'Priya S.', rating: 5, message: 'Very professional and caring doctor. Highly recommended for joint problems.' },
+                    { username: 'Arun K.', rating: 4, message: 'Great experience with the physiotherapy sessions. The staff is very supportive.' },
+                    { username: 'Lakshmi R.', rating: 5, message: 'My mother\'s arthritis has improved significantly under Dr. Noordeen\'s care.' },
+                    { username: 'Vikram P.', rating: 5, message: 'Sports injury recovery was faster than I expected. Excellent rehabilitation program.' }
+                ];
+                renderReviews(fallback);
+                if (noMsg) noMsg.style.display = 'none';
+
+                if (!firebaseReady || !db) return;
+
+                async function fetchRealReviews() {
+                    try {
+                        const snap = await db.collection('reviews').where('approved', '==', true).orderBy('createdAt', 'desc').get();
+                        const revs = [];
+                        snap.forEach(d => revs.push({ id: d.id, ...d.data() }));
+                        if (revs.length) renderReviews(revs);
+                    } catch (e1) {
+                        console.warn('Compound query failed, trying simpler query', e1);
+                        try {
+                            const snap2 = await db.collection('reviews').where('approved', '==', true).get();
+                            const revs2 = [];
+                            snap2.forEach(d => revs2.push({ id: d.id, ...d.data() }));
+                            revs2.sort((a, b) => (b.createdAt?.toMillis?.() || 0) - (a.createdAt?.toMillis?.() || 0));
+                            if (revs2.length) renderReviews(revs2);
+                        } catch (e2) {
+                            console.warn('Simple query also failed, fetching all reviews', e2);
+                            try {
+                                const snap3 = await db.collection('reviews').get();
+                                const revs3 = [];
+                                snap3.forEach(d => {
+                                    const data = d.data();
+                                    if (data.approved === true) revs3.push({ id: d.id, ...data });
+                                });
+                                revs3.sort((a, b) => (b.createdAt?.toMillis?.() || 0) - (a.createdAt?.toMillis?.() || 0));
+                                if (revs3.length) renderReviews(revs3);
+                            } catch (e3) {
+                                console.warn('All Firestore review queries failed, using fallback', e3);
+                            }
+                        }
+                    }
+
+                    db.collection('reviews').where('approved', '==', true).orderBy('createdAt', 'desc')
+                        .onSnapshot(snap => {
+                            const revs = [];
+                            snap.forEach(d => revs.push({ id: d.id, ...d.data() }));
+                            if (revs.length) renderReviews(revs);
+                        }, err => console.warn('Realtime listener error', err));
+                }
+
+                fetchRealReviews();
+            }
+
+            loadReviews();
+
+            const dateInput = document.getElementById('appointmentDate');
+            const timeInput = document.getElementById('appointmentTime');
+            const slotWarning = document.getElementById('slot-warning');
+            const sundayWarning = document.getElementById('sunday-warning');
+            const submitBtn = document.getElementById('submit-btn');
+            const todayStr = new Date().toISOString().split('T')[0];
+            if (dateInput) dateInput.setAttribute('min', todayStr);
+
+            let slotConflict = false;
+            let isSundaySelected = false;
+
+            function clearFieldError(id) { const inp = document.getElementById(id); const err = document.getElementById('error-' + id); if (inp) inp.classList.remove('error'); if (err) err.classList.remove('visible'); }
+            function showFieldError(id) { const inp = document.getElementById(id); const err = document.getElementById('error-' + id); if (inp) inp.classList.add('error'); if (err) err.classList.add('visible'); }
+            function hideValidationSummary() { document.getElementById('form-validation-summary')?.classList.remove('visible'); }
+            function showValidationSummary(msg) { const s = document.getElementById('form-validation-summary'); const m = document.getElementById('form-validation-msg'); if (s && m) { m.textContent = msg; s.classList.add('visible'); } }
+            function isSunday(dateStr) { if (!dateStr) return false; const d = new Date(dateStr + 'T00:00:00'); return d.getDay() === 0; }
+
+            function checkSunday() {
+                const date = dateInput?.value;
+                if (date && isSunday(date)) {
+                    isSundaySelected = true;
+                    sundayWarning?.classList.add('visible');
+                    dateInput?.classList.add('error');
+                    if (submitBtn) { submitBtn.disabled = true; submitBtn.style.opacity = '0.6'; }
+                    showValidationSummary('Appointments are not available on Sundays.');
+                } else {
+                    isSundaySelected = false;
+                    sundayWarning?.classList.remove('visible');
+                    dateInput?.classList.remove('error');
+                    hideValidationSummary();
+                    if (!slotConflict && submitBtn) { submitBtn.disabled = false; submitBtn.style.opacity = '1'; }
+                }
+            }
+
+            async function checkSlot() {
+                const date = dateInput?.value;
+                const time = timeInput?.value;
+                if (!date || !time) { slotWarning?.classList.remove('visible'); slotConflict = false; return; }
+                if (isSundaySelected) return;
+                if (!firebaseReady || !db) {
+                    const local = JSON.parse(localStorage.getItem('mjorthocare_bookings') || '[]');
+                    const conflict = local.some(b => b.appointmentDate === date && b.appointmentTime === time && (b.status === 'pending' || b.status === 'confirmed'));
+                    slotConflict = conflict;
+                    slotWarning?.classList.toggle('visible', conflict);
+                    if (submitBtn) { submitBtn.disabled = conflict; submitBtn.style.opacity = conflict ? '0.6' : '1'; }
+                    return;
+                }
+                try {
+                    const snap = await db.collection('appointments').where('appointmentDate', '==', date).where('appointmentTime', '==', time).where('status', 'in', ['pending', 'confirmed']).get();
+                    slotConflict = !snap.empty;
+                    slotWarning?.classList.toggle('visible', slotConflict);
+                    if (submitBtn) { submitBtn.disabled = slotConflict; submitBtn.style.opacity = slotConflict ? '0.6' : '1'; }
+                } catch (e) { slotConflict = false; slotWarning?.classList.remove('visible'); }
+            }
+
+            dateInput?.addEventListener('change', () => { checkSunday(); checkSlot(); });
+            timeInput?.addEventListener('change', checkSlot);
+
+            document.querySelectorAll('#booking-form input, #booking-form select').forEach(el => {
+                el.addEventListener('input', function() { clearFieldError(this.id); hideValidationSummary(); if (this.id === 'appointmentDate') { checkSunday(); checkSlot(); } if (this.id === 'appointmentTime') checkSlot(); });
+                el.addEventListener('change', function() { clearFieldError(this.id); hideValidationSummary(); if (this.id === 'appointmentDate') { checkSunday(); checkSlot(); } if (this.id === 'appointmentTime') checkSlot(); });
+            });
+
+            function generateBookingID() { const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'; const seg = (l) => { let s = ''; for (let i = 0; i < l; i++) s += chars[Math.floor(Math.random() * chars.length)]; return s; }; return 'MJ-' + seg(4) + '-' + seg(4); }
+
+            function showToast(msg, type = 'info') { const t = document.getElementById('toast'); const tm = document.getElementById('toast-msg'); if (!t || !tm) return; tm.textContent = msg; t.style.borderLeftColor = type === 'success' ? '#22c55e' : type === 'error' ? '#ef4444' : 'var(--primary)'; t.classList.add('active'); setTimeout(() => t.classList.remove('active'), 3500); }
+
+            // ==================== BUILD WHATSAPP MESSAGE ====================
+            function buildWhatsAppMessage(bookingData) {
+                const lines = [
+                    '🦴 *New Appointment Booking*',
+                    '',
+                    '*Booking ID:* ' + bookingData.bookingId,
+                    '*Name:* ' + bookingData.patientName,
+                    '*Phone:* ' + bookingData.mobileNumber,
+                    '*Treatment:* ' + bookingData.treatment,
+                    '*Date:* ' + bookingData.appointmentDate,
+                    '*Time:* ' + bookingData.appointmentTime
+                ];
+                if (bookingData.message && bookingData.message.trim() !== '') {
+                    lines.push('*Message:* ' + bookingData.message);
+                }
+                lines.push('');
+                lines.push('_Sent via  MJ Clinic  Booking System_');
+                return lines.join('\n');
+            }
+
+            document.getElementById('booking-form')?.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                hideValidationSummary();
+                const name = document.getElementById('patientName')?.value?.trim() || '';
+                const mobile = document.getElementById('mobileNumber')?.value?.trim() || '';
+                const email = document.getElementById('email')?.value?.trim() || '';
+                const treatment = document.getElementById('treatment')?.value || '';
+                const date = dateInput?.value || '';
+                const time = timeInput?.value || '';
+                let errors = [];
+                if (!name || name.length < 2) { errors.push('Full name required.'); showFieldError('patientName'); } else clearFieldError('patientName');
+                if (!mobile || !/^[6-9]\d{9}$/.test(mobile)) { errors.push('Valid mobile required.'); showFieldError('mobileNumber'); } else clearFieldError('mobileNumber');
+                if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { errors.push('Valid email required.'); showFieldError('email'); } else clearFieldError('email');
+                if (!treatment) { errors.push('Select treatment.'); showFieldError('treatment'); } else clearFieldError('treatment');
+                if (!date) { errors.push('Date required.'); showFieldError('appointmentDate'); } else if (isSunday(date)) { errors.push('No Sundays.'); showFieldError('appointmentDate'); sundayWarning?.classList.add('visible'); isSundaySelected = true; } else { clearFieldError('appointmentDate'); sundayWarning?.classList.remove('visible'); isSundaySelected = false; }
+                if (!time) { errors.push('Time required.'); showFieldError('appointmentTime'); } else clearFieldError('appointmentTime');
+                if (errors.length > 0) { showValidationSummary(errors.join(' ')); showToast('Please fix errors', 'error'); return; }
+                if (slotConflict) { showValidationSummary('Slot already booked.'); showToast('Slot already booked', 'error'); return; }
+                if (isSundaySelected) { showValidationSummary('No Sundays.'); showToast('No Sundays', 'error'); return; }
+
+                if (submitBtn) { submitBtn.disabled = true; submitBtn.innerHTML = '<i class="ri-loader-4-line ri-spin"></i> Processing...'; }
+                const bookingData = {
+                    bookingId: generateBookingID(),
+                    patientName: name, mobileNumber: mobile, email, treatment,
+                    appointmentDate: date, appointmentTime: time,
+                    message: document.getElementById('message')?.value?.trim() || '',
+                    status: 'pending',
+                    createdAt: firebase.firestore?.FieldValue?.serverTimestamp ? firebase.firestore.FieldValue.serverTimestamp() : new Date().toISOString(),
+                    timestamp: Date.now()
+                };
+                try {
+                    if (firebaseReady && db) await db.collection('appointments').add(bookingData);
+                    else {
+                        const existing = JSON.parse(localStorage.getItem('mjorthocare_bookings') || '[]');
+                        existing.push(bookingData);
+                        localStorage.setItem('mjorthocare_bookings', JSON.stringify(existing));
+                    }
+                    document.getElementById('popup-booking-id').textContent = 'Booking ID: ' + bookingData.bookingId;
+                    document.getElementById('success-popup').classList.add('active');
+                    this.reset();
+                    slotWarning?.classList.remove('visible'); sundayWarning?.classList.remove('visible');
+                    hideValidationSummary(); slotConflict = false; isSundaySelected = false;
+                    document.querySelectorAll('.field-error').forEach(el => el.classList.remove('visible'));
+                    showToast('Booked!', 'success');
+
+                    // Open WhatsApp with FULL formatted booking details
+                    const waMessage = buildWhatsAppMessage(bookingData);
+                    setTimeout(() => {
+                        window.open('https://wa.me/' + CLINIC_WHATSAPP + '?text=' + encodeURIComponent(waMessage), '_blank');
+                    }, 1400);
+                } catch (err) { showToast('Error, try again', 'error'); } finally {
+                    if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = '<i class="ri-calendar-check-line"></i> Confirm Appointment'; }
+                }
+            });
+
+            document.getElementById('float-whatsapp')?.addEventListener('click', () => window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=Hi Sir I need Consultation `, '_blank'));
+            document.getElementById('float-call')?.addEventListener('click', () => window.location.href = `tel:${CLINIC_PHONE}`);
+
+            function runGSApAnimations() {
+                if (typeof gsap !== 'undefined') {
+                    gsap.from('.hero-text h1', { opacity: 0, y: 36, duration: 0.9, delay: 0.25, ease: 'power3.out' });
+                    gsap.from('.hero-text p', { opacity: 0, y: 26, duration: 0.8, delay: 0.5, ease: 'power3.out' });
+                    gsap.from('.hero-btns', { opacity: 0, y: 22, duration: 0.7, delay: 0.65, ease: 'power3.out' });
+                    gsap.from('.hero-image', { opacity: 0, x: 50, duration: 1, delay: 0.4, ease: 'power3.out' });
+                }
+            }
+            if (typeof gsap !== 'undefined') runGSApAnimations();
+            else {
+                const checkGsap = setInterval(() => {
+                    if (typeof gsap !== 'undefined') {
+                        clearInterval(checkGsap);
+                        runGSApAnimations();
+                    }
+                }, 50);
+                setTimeout(() => clearInterval(checkGsap), 3000);
+            }
+
+            document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', function(e) { const t = document.querySelector(this.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); } }); });
+        })();
+    </script>
+</body>
+</html>
